@@ -1,0 +1,34 @@
+{
+  "name": "01_酸素が2倍",
+  "accent": "#FFC83A",
+  "voice": false,
+  "scenes": [
+    {"sec": 1.9, "light": "night", "floor": "soft", "bloom": 0.35, "bright": 1.25,
+     "camera": {"move": "crash", "look": [-0.4, 1.0, -0.1], "angle": 34, "height": 1.3, "dist": 5.8, "fov": 34, "hand": 0.6, "blur": 0.2, "to": {"angle": 14, "dist": 5.2}},
+     "telop": {"text": ["もし酸素が", "2秒ごとに2倍"], "em": ["2倍"], "style": "impact", "pos": 210, "size": 0.72},
+     "sfx": [[0, "boom"], [0.5, "tick"], [1.2, "pop", 0.8], [-0.9, "riser"]]},
+
+    {"sec": 2.5, "light": "night", "floor": "soft", "bloom": 0.3, "bright": 1.2,
+     "camera": {"move": "push", "look": [-0.85, 2.3, -0.4], "angle": 12, "height": 0.45, "dist": 8.2, "fov": 46, "hand": 1.5, "blur": 0.15},
+     "telop": {"text": ["2秒後", "酸素 2倍"], "em": ["2倍"], "style": "impact", "pos": 250, "size": 0.8, "at": 0.25},
+     "sfx": [[0.25, "boom"], [0.3, "whoosh"], [1.5, "hit", 0.7]]},
+
+    {"sec": 2.8, "light": "sunset", "floor": "soft", "fog": 0.012, "bloom": 0.35,
+     "camera": {"move": "still", "look": [0, 1.25, -1.0], "angle": -5, "height": 1.0, "dist": 6.6, "fov": 46, "hand": 1.6, "blur": 0.2, "to": {"look": [0, 1.25, 6.6]}},
+     "telop": {"text": ["6秒後", "酸素 8倍"], "em": ["8倍"], "style": "impact", "pos": 230, "size": 0.8},
+     "sfx": [[0, "whoosh"], [0.67, "boom", 0.8], [1.67, "boom", 0.8], [-0.9, "riser"]]},
+
+    {"sec": 2.8, "light": "night", "floor": "mirror", "fog": 0.012, "bloom": 0.5, "bright": 1.2,
+     "camera": {"move": "crane", "amount": 0.5, "look": [0, 12.9, -7], "angle": 14, "height": 14.9, "dist": 13.2, "fov": 44, "hand": 1.0, "blur": 0.1},
+     "telop": {"text": ["10秒後", "酸素 32倍"], "em": ["32倍"], "style": "impact", "pos": 230, "size": 0.8},
+     "sfx": [[0, "boom"], [0.2, "whoosh"], [1.0, "hit", 0.8], [-0.9, "riser"]]},
+
+    {"sec": 3.4, "light": "space", "floor": "none", "bloom": 1.1,
+     "camera": {"move": "pull", "look": [0, 2.1, 0], "angle": 22, "height": 2.4, "dist": 12.5, "fov": 34, "hand": 0.4, "amount": 0.8},
+     "telop": [
+       {"text": ["20秒後", "酸素 1024倍"], "em": ["1024倍"], "style": "impact", "pos": 200, "size": 0.74, "at": 0.15, "until": 1.75},
+       {"text": ["地球が燃えた"], "em": ["燃えた"], "style": "impact", "pos": 250, "size": 0.85, "at": 1.85}
+     ],
+     "sfx": [[0, "boom"], [0.3, "whoosh", 0.7], [1.85, "hit"]]}
+  ]
+}
