@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>moshimo-3d</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Noto Sans JP","Noto Sans CJK JP",sans-serif;font-weight:800;font-feature-settings:"palt";color:#fff}
+canvas#gl{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#tl{position:absolute;inset:0;pointer-events:none}.tp{position:absolute;white-space:nowrap;line-height:1.18}.tp div{white-space:nowrap}.ch{display:inline-block;white-space:pre}
+#cap{position:absolute;left:60px;right:60px;top:1405px;text-align:center}#cap span{display:inline-block;font-size:50px;line-height:1.35;font-weight:700;padding:12px 32px;border-radius:20px;background:rgba(0,0,0,.62);color:#fff}</style>
+<script type="importmap">{"imports":{"three":"./three/three.module.js"}}</script>
+<body><canvas id="gl" width="1080" height="1920"></canvas><div id="tl"></div><div id="cap"></div>
+<script type="module">
+import {Kit} from './kit.js';
+window.ready=(async()=>{const tl=await fetch('work/timeline.json').then(r=>r.json());await document.fonts.ready;const K=new Kit(document.querySelector('#gl'),tl);window.K=K;const m=await import('./work/scene.js');await m.default(K);await K.finish();return{warns:K.warns}})();
+window.setT=t=>window.K.draw(t);
+</script></body></html>
